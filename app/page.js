@@ -30,7 +30,7 @@ export default async function Home() {
       }}
     >
       <Confetti />
-      <h1>Página quebrada</h1>
+      <h1>Em Construção</h1>
       <p style={{ maxWidth: "40rem", fontSize: "1.25rem" }}>
         Estamos neste exato momento reconstruindo o TabNews, um lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
