@@ -13,6 +13,7 @@ Implementação do [TabNews](https://www.tabnews.com.br) para o [curso.dev](http
 - `npm run lint`: verifica o código com ESLint
 - `npm run format`: formata o código com Prettier
 - `npm run format:check`: verifica a formatação sem alterar arquivos
+- `npm test`: faz o build e roda os testes com Vitest contra o servidor de produção
 
 ## Convenções
 
