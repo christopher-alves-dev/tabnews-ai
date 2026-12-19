@@ -3,6 +3,8 @@ import { spawn } from "node:child_process";
 const port = 3001;
 
 export default async function setup({ provide }) {
+  process.loadEnvFile(".env.development");
+
   const server = spawn("node_modules/.bin/next", ["start", "-p", port], {
     stdio: "inherit",
   });
