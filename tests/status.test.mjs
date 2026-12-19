@@ -14,7 +14,3 @@ test("GET /api/v1/status retorna o estado do banco de dados", async () => {
     opened_connections: 1,
   });
 });
-
-test("GET /api/v1/status responde", async () => {
-  await fetch(`${baseUrl}/api/v1/status`);
-});
